@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registan Travel - Bootstrap Version</title>
+    <!-- Подключаем Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --registan-night: #0B1F4B;
+            --tile-gold: #E0A526;
+            --sand: #FAF6EE;
+        }
+        body {
+            background-color: var(--sand);
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: var(--registan-night) !important;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--tile-gold) !important;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, var(--registan-night), #1a365d);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .btn-custom {
+            background-color: var(--tile-gold);
+            color: var(--registan-night);
+            font-weight: bold;
+        }
+        .btn-custom:hover {
+            background-color: #f5b936;
+        }
+        .card {
+            border-top: 4px solid var(--registan-night);
+            position: relative;
+        }
+        .badge-custom {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--tile-gold);
+            color: var(--registan-night);
+        }
+        footer {
+            background-color: var(--registan-night);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand font-serif fw-bold" href="#">Registan <span style="color: var(--tile-gold);">Travel</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index-bootstrap.html">Home (Bootstrap)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home (Pure CSS)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section mt-5 pt-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold font-serif">Discover Uzbekistan with Bootstrap</h1>
+            <p class="lead">Explore ancient cities and rich culture using modern framework grid systems.</p>
+            <a href="booking.html" class="btn btn-custom btn-lg mt-3">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Tours Cards Section -->
+    <main class="container my-5">
+        <h2 class="text-center mb-4 font-serif" style="color: var(--registan-night);">Our Popular Tours</h2>
+        <div class="row g-4">
+            
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/old-tashkent-walk.jpg" class="img-fluid" alt="Old Tashkent Walk" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">Best seller</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Old Tashkent Walk</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Tashkent</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 1</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">35 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/registan-gur-e-amir.jpg" class="img-fluid" alt="Registan & Gur-e-Amir" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">Top rated</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Registan & Gur-e-Amir</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Samarkand</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 2</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">120 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/khiva-itchan-kala.jpg" class="img-fluid" alt="Khiva Itchan Kala" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">New</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Khiva Itchan Kala</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Khiva</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 3</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">210 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/bukhara-heritage.jpg" class="img-fluid" alt="Bukhara Heritage" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">Weekend</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Bukhara Heritage</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Bukhara</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 2</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">140 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/fergana-valley.jpg" class="img-fluid" alt="Fergana Valley" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">Hidden gems</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Fergana Valley</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Fergana</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 3</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">180 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm overflow-hidden">
+                    <img src="images/golden-desert.jpg" class="img-fluid" alt="Golden Desert" style="height: 220px; width: 100%; object-fit: cover;">
+                    <div class="p-3 position-relative">
+                        <span class="badge badge-custom rounded-pill">Adventure</span>
+                        <div class="card-body p-0 pt-4">
+                            <h3 class="card-title h5 font-serif">Golden Desert</h3>
+                            <p class="card-text text-muted mb-1"><strong>City:</strong> Kyzylkum</p>
+                            <p class="card-text text-muted mb-3"><strong>Days:</strong> 4</p>
+                            <p class="fw-bold fs-5" style="color: var(--registan-night);">260 USD</p>
+                            <a href="booking.html" class="btn btn-dark w-100">Select Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p class="mb-0">&copy; 2026 Registan Travel Agency. Bootstrap Version.</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
